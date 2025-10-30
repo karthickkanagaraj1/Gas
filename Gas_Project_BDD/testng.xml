@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Feature-Priority-Suite">
+    <test name="Priority-Execution">
+        <classes>
+            <class name="runner.prepaidRunner"/>
+            <class name="runner.MisRunner"/>
+        </classes>
+    </test>
+</suite>
